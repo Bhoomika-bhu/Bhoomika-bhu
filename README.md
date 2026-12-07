@@ -1,64 +1,112 @@
-# Bhoomika-bhu
+👋 Hey, I'm Bhoomika K S!
 
-Hi, I'm Bhoomika K S! 👋
+💻 Computer Science Student | Aspiring Software Developer | Tech Enthusiast
 
-🎓 Computer Science and Engineering Student
-💻 Aspiring Software Developer
 📍 Bengaluru, Karnataka, India
 
-👩‍💻 About Me
+I'm a Computer Science and Engineering student at Sir M. Visvesvaraya Institute of Technology, passionate about technology, problem-solving and building applications that solve real-world problems.
 
-- I'm pursuing B.E. in Computer Science and Engineering at Sir M. Visvesvaraya Institute of Technology, Bengaluru.
-- Passionate about Software Development, Problem Solving and Artificial Intelligence.
-- Interested in building practical and innovative applications.
-- Always eager to learn new technologies and improve my programming skills.
+Currently, I'm focusing on strengthening my programming fundamentals, developing practical projects and preparing myself for opportunities in the software industry.
 
-🛠️ Technical Skills
+I believe in learning by building, improving through practice and turning ideas into working solutions.
+
+---
+
+🚀 About Me
+
+- 🎓 Pursuing B.E. in Computer Science and Engineering.
+- 💡 Interested in Software Development, AI and Full-Stack Development.
+- 🧩 Continuously improving my Data Structures and Algorithms skills.
+- 🛠️ Enjoy building practical applications and exploring new technologies.
+- 🤝 Interested in collaborative projects, hackathons and internships.
+- 🎯 Working towards becoming a skilled Software Developer.
+
+💻 Technical Skills
 
 Programming Languages
 
-- C 
-- C++ 
+- C – 70%
+- C++ – 70%
 - Java
 - Python
 
-Web Development
+Web Technologies
 
 - HTML
 - CSS
 - JavaScript
 - React
 
-Areas of Interest
+Tools & Platforms
 
-- Data Structures and Algorithms
-- Software Development
-- Artificial Intelligence
-- Web Development
+- Git
+- GitHub
+- VS Code
+- Docker
 
-🚀 My GitHub Projects
+🌟 Featured Projects
 
-Project| Description
-SignDesk| Sign Language to Text Converter
-FestClean| Smart Festival Waste Management
-ButterflyAI| AI-based project
-Flappybird| JavaScript Game
-Skilllab| HTML Project
-React| React Development
-Encryption_Decription| Encryption and Decryption
-BloodLifeStream| Blood-related project
-COURSEJAVA| Java Practice
-Js.1| JavaScript Project
+1. SignDesk
 
-🎯 Career Objective
+Sign Language to Text Converter – A project focused on recognizing sign language and converting it into readable text to support communication at help desks.
 
-To become a skilled Software Developer, strengthen my problem-solving abilities and contribute to real-world projects through continuous learning and innovation.
+2. FestClean
 
-📫 Connect With Me
+Smart Festival Waste Management – A project focused on AI-assisted waste identification, reporting and cleanup management.
 
-- GitHub: https://github.com/Bhoomika-bhu
-- LinkedIn: https://www.linkedin.com/in/bhoomika-bhoomika-69475a378/
+3. ButterflyAI
+
+An AI-focused project exploring practical applications of artificial intelligence.
+
+4. Cloud Orchestrator
+
+A cloud management and orchestration project.
+
+5. Flappy Bird
+
+A JavaScript-based game development project.
+
+6. Encryption & Decryption
+
+A Java-based project exploring encryption and decryption concepts.
+
+More Projects
+
+Explore my other repositories for Java, JavaScript, React, HTML and programming practice.
+
+🔗 Explore all my projects:
+https://github.com/Bhoomika-bhu?tab=repositories
 
 ---
 
-⭐ Thanks for visiting my GitHub profile!
+📚 Currently Learning & Improving
+
+- Data Structures and Algorithms
+- Advanced Java and C++
+- Problem Solving
+- Full-Stack Development
+- Artificial Intelligence and Machine Learning
+- Software Development Practices
+
+🎯 My Goals
+
+- Build meaningful real-world software projects.
+- Strengthen problem-solving and coding skills.
+- Gain practical industry experience through internships.
+- Contribute to collaborative development projects.
+- Grow into a confident and capable Software Developer.
+
+🤝 Let's Connect!
+
+- 💼 LinkedIn: https://www.linkedin.com/in/bhoomika-bhoomika-69475a378/
+- 🐙 GitHub: https://github.com/Bhoomika-bhu
+
+---
+
+✨ A little about my journey
+
+I'm not just learning to write code; I'm learning to turn ideas into solutions, challenges into experience and knowledge into something meaningful.
+
+Always learning. Always building. Always growing. 🚀
+
+⭐ Thanks for visiting my profile!
