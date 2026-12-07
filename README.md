@@ -44,6 +44,12 @@ Tools & Platforms
 - VS Code
 - Docker
 
+🧰 Languages & Tools
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=c,cpp,java,python,html,css,js,react,git,github,vscode,docker" />
+</p>
+
 🌟 Featured Projects
 
 1. SignDesk
